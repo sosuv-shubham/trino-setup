@@ -1,1 +1,2 @@
 # trino-setup
+CodeRabbit test
